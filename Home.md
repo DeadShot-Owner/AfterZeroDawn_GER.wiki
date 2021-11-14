@@ -12,12 +12,13 @@
 * ausgeglichene Loot-Economy
 * zähme streunende Hunde 
 * Baugrund kaufen
-* versch. Autos
+* Autos
 * Rangsystem
+* Waffen+
 * versteckter BlackMarket
 * Autos auf der Map zum reparieren 
 * Garagen
-* Auto Tarnnetze zum abdecken 
+* CarCover
 * Banking
 * Equipment System 
 * Gänsehaut Feeling 
