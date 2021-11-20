@@ -10,7 +10,6 @@
 * kontaminierte Zonen
 * leichte bis harte Zombies
 * ausgeglichene Loot-Economy
-* zähme streunende Hunde 
 * Baugrund kaufen
 * Autos
 * Rangsystem
