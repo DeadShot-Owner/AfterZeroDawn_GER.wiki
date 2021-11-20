@@ -22,3 +22,23 @@
 * Banking
 * Equipment System 
 * Gänsehaut Feeling 
+
+***
+Allgemeine Servereinstellungen: 
+* Tag 3 Stunden 
+* Nacht 1 Stunde 
+* Baseraid ist deaktiviert
+* Autos aufbrechen ist deaktiviert
+* Zombies haben verschiedene Stärken (Stadt einfacher - Soldaten stärker)
+* Zombies können Türen aufbrechen
+* durch das Umfahren von Zombies nimmt das Auto schaden 
+* Zombies können zerteilt und eine Maske gecraftet werden, damit sie euch nicht mehr so wahrnehmen
+* die Inventarslots sind geringer
+* euer Grabstein bleibt 2 Stunden liegen, auch über den Serverrestart hinaus 
+* durch das Verbinden eines Schlüssels mit einem Auto erhält dieses euren Namen
+* es gibt verschiedene Aufgaben (Missionen per Map, Missionen über Funk, Rätsel durch Fotos die rumliegen) 
+* viele Vanilla Items wurden deaktiviert (alle Tents, Klamotten die keiner braucht, Landminen, Granaten etc.)
+* Hunde können gezähmt werden mit Knochen oder herbeigerufen durch Hundehütte + Knochen
+* Autos können mit einem Schraubenschlüssel geflippt werden
+* um Chatten zu können, benötigt ihr einen PDA inkl. Batterie
+* Auto schaden ist an, bis 60kmh Aufprall passiert nichts, danach könnt ihr Ohnmächtig werden oder sogar sterben 
