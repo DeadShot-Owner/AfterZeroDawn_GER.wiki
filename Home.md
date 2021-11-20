@@ -23,7 +23,7 @@
 * Gänsehaut Feeling 
 
 ***
-##Allgemeine Servereinstellungen: 
+## Allgemeine Servereinstellungen: 
 * Tag 3 Stunden 
 * Nacht 1 Stunde 
 * Baseraid ist deaktiviert
