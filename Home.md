@@ -31,7 +31,6 @@
 * Zombies haben verschiedene Stärken (Stadt einfacher - Soldaten stärker)
 * Zombies können Türen aufbrechen
 * durch das Umfahren von Zombies nimmt das Auto schaden 
-* Zombies können zerteilt und eine Maske gecraftet werden, damit sie euch nicht mehr so wahrnehmen
 * die Inventarslots sind geringer
 * euer Grabstein bleibt 2 Stunden liegen, auch über den Serverrestart hinaus 
 * durch das Verbinden eines Schlüssels mit einem Auto erhält dieses euren Namen
