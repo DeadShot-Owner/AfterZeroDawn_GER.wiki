@@ -3,8 +3,8 @@
 
 **Nahrungshändler**
 * Trinken
-> kein Alkohol
-> Alkohol
+  * kein Alkohol
+  * Alkohol
 * Suppen
 * Verpacktes Essen
 * Früchte
