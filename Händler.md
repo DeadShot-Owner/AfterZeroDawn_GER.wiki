@@ -5,7 +5,23 @@
 * Trinken
   * kein Alkohol
   * Alkohol
-* Suppen
-* Verpacktes Essen
-* Früchte
-* Gemüse
+* Essen
+  * Suppen
+  * Verpacktes Essen
+  * Snacks
+  * Früchte
+  * Gemüse
+* Jagd
+  * Fleisch
+  * Fisch 
+* Anbau
+  * Ausrüstung
+  * Samen
+* Honigherstellung
+  * Ausrüstung
+  * Ertrag
+
+**Bauhändler** 
+* Storages
+* Camping 
+* 
