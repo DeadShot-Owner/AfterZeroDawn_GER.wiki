@@ -24,7 +24,7 @@ Wie ihr dort am Besten vorgeht müsst ihr selbst herausfinden.
 Diese Missionen könnt ihr über die Frequenz 97.5 erreichen, ihr müsst dort die Nachrichten analysieren und erfahrt, wo ihr was machen müsst.
 ***
 ## Vorhandene Missionen
-* Apartment
+* [Appartment](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Appartment)
 * BearHunt
 * Camp
 * CityMall
