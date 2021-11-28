@@ -4,7 +4,7 @@
 ***
 ## Was euch erwartet: 
 * [Händler in Mogilevka](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Händler)
-* Missionen
+* [Missionen](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Missionen)
 * PvP Area um Pavlovo
 * radioaktive Zonen
 * kontaminierte Zonen
