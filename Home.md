@@ -3,7 +3,7 @@
 ![](https://www.deadshots.de/wp-content/uploads/2021/11/blank2-1.png)
 ***
 ## Was euch erwartet: 
-* zentraler Trader in Mogilevka
+* [Händler in Mogilevka](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Händler)
 * Missionen
 * PvP Area um Pavlovo
 * radioaktive Zonen
