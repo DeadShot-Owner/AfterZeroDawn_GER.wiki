@@ -25,7 +25,7 @@ Diese Missionen könnt ihr über die Frequenz 97.5 erreichen, ihr müsst dort di
 ***
 ## Vorhandene Missionen
 * [Appartment](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Appartment)
-* BearHunt
+* [BearHunt](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Bear-Hunt)
 * Camp
 * CityMall
 * FreePigs
