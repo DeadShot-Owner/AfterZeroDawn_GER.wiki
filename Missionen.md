@@ -1,10 +1,10 @@
 # Alle Missionen beinhalten größtenteils Vanilla Loot, aber hier kann ab und an was schönes dabei sein! 
 ***
 Es werden keine Details zu den Missionen bekannt gegeben, außer dass diese anhand des Schwierigkeitsgrades gekennzeichnet sind, das sind lediglich die Missionen, die auf der Map gekennzeichnet werden.
-(*)    Leicht 
-(**)   Mittel
-(***)  Schwer 
-(****) Hardcore
+* ( * )    Leicht 
+* ( ** )   Mittel
+* ( *** )  Schwer 
+* ( **** ) Hardcore
 
 ***
 Wie ihr dort am Besten vorgeht müsst ihr selbst herausfinden.
