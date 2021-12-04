@@ -28,7 +28,7 @@
 * [Basebau](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Basebau)
 * [Missionen]()
 * [PvP Zone]()
-* [Ersatzanspruch]()
+* [Ersatzanspruch](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Ersatzanspruch)
 ***
 ## Allgemeine Servereinstellungen: 
 * Tag 3 Stunden 
