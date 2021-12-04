@@ -2,6 +2,7 @@
 ***
 Punkte könnt ihr durch folgende Aktionen sammeln
 | Aktion | Punkte |
+|----|----|
 | Zombie töten | 25 - 250|
 | Nutztiere töten | 25 - 50|
 | Wölfe töten |25 - 75|
