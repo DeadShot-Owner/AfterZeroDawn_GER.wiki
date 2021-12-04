@@ -24,6 +24,7 @@
 
 ***
 ## Regeln 
+* [Allgemein](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Allgemein)
 ***
 ## Allgemeine Servereinstellungen: 
 * Tag 3 Stunden 
