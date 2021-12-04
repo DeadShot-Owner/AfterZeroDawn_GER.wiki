@@ -26,6 +26,9 @@
 ## Regeln 
 * [Allgemein](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Allgemein)
 * [Basebau](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Basebau)
+* [Missionen]()
+* [PvP Zone]()
+* [Ersatzanspruch]()
 ***
 ## Allgemeine Servereinstellungen: 
 * Tag 3 Stunden 
