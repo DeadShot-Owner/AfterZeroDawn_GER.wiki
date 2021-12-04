@@ -1,5 +1,27 @@
 ## Folgende Ränge für den Ruf gibt es 
-# Ruf
+***
+Punkte könnt ihr durch folgende Aktionen sammeln
+| Aktion | Punkte |
+| ----------|----------|
+| ----------|----------|
+| ----------|----------|
+Zombie töten
+        250.0,
+        25.0
+    ],
+    "KillAnimal": [
+        50.0,
+        25.0
+    ],
+    "KillWolf": [
+        75.0,
+        25.0
+    ],
+    "KillBear": [
+        100.0,
+        50.0
+    ],
+
 | Name |Abzeichen |
 | ----------|----------|
 |Privat|![](https://www.deadshots.de/wp-content/uploads/2021/08/R0.png)|
