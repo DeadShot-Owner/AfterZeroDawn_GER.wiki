@@ -1,4 +1,8 @@
-Befindet sich in Mogilevka und ist auf der Karte markiert
+## Befindet sich in Mogilevka und ist auf der Karte markiert
+***
+Der Trader hat verschiedene Optionen die er anzeigt, wenn ihr auf ihn schaut. 
+Beim "F" könnt ihr durch diese durchscrollen (Kaufen, Verkaufen, Examination etc)
+***
 
 # Folgendes könnt ihr hier kaufen und verkaufen: 
 * Nahrung
