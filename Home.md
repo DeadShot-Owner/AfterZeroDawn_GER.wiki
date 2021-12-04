@@ -12,7 +12,7 @@
 * ausgeglichene Loot-Economy
 * Baugrund kaufen
 * Autos
-* Rangsystem
+* [Rangsystem](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Rangsystem)
 * Waffen+
 * versteckter BlackMarket
 * Autos auf der Map zum reparieren 
