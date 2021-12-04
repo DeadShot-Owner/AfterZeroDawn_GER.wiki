@@ -1,6 +1,6 @@
 Befindet sich in Mogilevka und ist auf der Karte markiert
 
-#Folgendes könnt ihr hier kaufen und verkaufen: 
+# Folgendes könnt ihr hier kaufen und verkaufen: 
 ## Nahrung
 ## Baumaterialien
 ## Zivil- und Militärklamotten
