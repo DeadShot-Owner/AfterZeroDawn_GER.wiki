@@ -23,9 +23,7 @@
 * Gänsehaut Feeling 
 
 ***
-
-* Ersatzanspruch Regelung 
-
+## Regeln 
 ***
 ## Allgemeine Servereinstellungen: 
 * Tag 3 Stunden 
