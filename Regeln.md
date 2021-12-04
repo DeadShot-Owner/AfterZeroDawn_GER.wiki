@@ -18,9 +18,9 @@
 - Fahrzeuge die ohne Abdeckung werden nach 3 Tagen automatisch despawnen
 
 Regelverletzungen werden mit einem 3-stufigen Warnsystem geahndet
-1. Schritt = Verwarnung
-2. Schritt = Bann für mindestens 24 Stunden
-3. Schritt = Permanenter Bann
+* Erst = Verwarnung
+* Danach = Bann für mindestens 24 Stunden
+* und dann = Permanenter Bann
 
 Bei offensitlichen Regelverletzungen können Schritt 1 oder 2 auch übersprungen werden. Bei besonders schweren Verstößen (z.B. Hacking, Bugusing oder Duping) erfolgt immer ein Permanenter Bann ohne Warnung.
 
