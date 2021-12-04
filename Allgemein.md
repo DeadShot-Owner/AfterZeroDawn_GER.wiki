@@ -1,4 +1,4 @@
-## InGame
+### InGame
 - Das Wort eines Admins hat das meiste Gewicht (Sachverhalte sollten immer im TS oder Discord Ticket besprochen werden)
 - Nur Deutsch und Englisch auf dem Server schreiben und/oder reden
 - Keinen Einsatz von Kraftausdrücken und/oder Beleidigungen
@@ -16,7 +16,7 @@
 - Aktive Server Werbung für andere Server in Discord oder InGame ist verboten
 - Wenn ihr dem Server beitritt, seid ihr automatisch damit einverstanden, dass euer Charakter und Ton in einem Stream/Youtube Video vorhanden sein kann
 
-Regelverletzungen werden mit einem 3-stufigen Warnsystem geahndet
+## Regelverletzungen werden mit einem 3-stufigen Warnsystem geahndet
 * Erst = Verwarnung
 * Danach = Bann für mindestens 24 Stunden
 * und dann = Permanenter Bann
