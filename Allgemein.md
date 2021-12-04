@@ -1,4 +1,4 @@
-### InGame
+## InGame
 - Das Wort eines Admins hat das meiste Gewicht (Sachverhalte sollten immer im TS oder Discord Ticket besprochen werden)
 - Nur Deutsch und Englisch auf dem Server schreiben und/oder reden
 - Keinen Einsatz von Kraftausdrücken und/oder Beleidigungen
