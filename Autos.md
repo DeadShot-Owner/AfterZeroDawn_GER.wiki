@@ -2,9 +2,9 @@
 
 ***
 # DESPAWNZEITEN
-## Autos bleiben ohne CarCover 3 Tage auf dem Server.
-## Autos mit CarCover bleiben 2 Wochen auf dem Server.
-## Garagen stehen zur Verfügung, hier können Autos für längere Zeit geparkt werden. 
+* Autos bleiben ohne CarCover 3 Tage auf dem Server.
+* Autos mit CarCover bleiben 2 Wochen auf dem Server.
+* Garagen stehen zur Verfügung, hier können Autos für längere Zeit geparkt werden. 
 
 ***
 
