@@ -1,4 +1,4 @@
-## InGame Regeln
+## InGame
 - Das Wort eines Admins hat das meiste Gewicht (Sachverhalte sollten immer im TS oder Discord Ticket besprochen werden)
 - Das Fragen nach Admins im Spiel ist verboten - Nutzt das TicketSystem im Discord oder schaut ob im TS ein Admin anwesend ist)
 - Nur Deutsch und Englisch auf dem Server schreiben und/oder reden
