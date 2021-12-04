@@ -22,12 +22,13 @@ Wie ihr dort am Besten vorgeht müsst ihr selbst herausfinden.
 # Missionen über Funk 
 ***
 Diese Missionen könnt ihr über die Frequenz 97.5 erreichen, ihr müsst dort die Nachrichten analysieren und erfahrt, wo ihr was machen müsst.
+Der Radiofunk erscheint in Deutsch und dahinter in () in English. 
 ***
 ## Vorhandene Missionen
-* [Appartment](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Appartment)
-* [BearHunt](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Bear-Hunt)
-* [Camp](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/Camp)
-* [CityMall](https://github.com/DeadShot-Owner/AfterZeroDawn_GER/wiki/CityMall)
+* Appartment
+* BearHunt
+* Camp
+* CityMall
 * FreePigs
 * Graveyard
 * Horde
@@ -37,7 +38,6 @@ Diese Missionen könnt ihr über die Frequenz 97.5 erreichen, ihr müsst dort di
 * UrbanMall
 * NigerianPrince
 * PopSmoke
-* HeliSteal
 * TrainWreck
 * Convoy
 * CaptureFlag
