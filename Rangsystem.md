@@ -1,5 +1,3 @@
-## Folgende Ränge für den Ruf gibt es 
-***
 Punkte könnt ihr durch folgende Aktionen sammeln
 | Aktion | Punkte |
 |----|----|
