@@ -2,25 +2,13 @@
 ***
 Punkte könnt ihr durch folgende Aktionen sammeln
 | Aktion | Punkte |
-| ----------|----------|
-| ----------|----------|
-| ----------|----------|
-Zombie töten
-        250.0,
-        25.0
-    ],
-    "KillAnimal": [
-        50.0,
-        25.0
-    ],
-    "KillWolf": [
-        75.0,
-        25.0
-    ],
-    "KillBear": [
-        100.0,
-        50.0
-    ],
+| Zombie töten | 25 - 250|
+| Nutztiere töten | 25 - 50|
+| Wölfe töten |25 - 75|
+| Bären töten |50 - 100|
+| Andere Versorgen |50 - 100|
+
+***
 
 | Name |Abzeichen |
 | ----------|----------|
